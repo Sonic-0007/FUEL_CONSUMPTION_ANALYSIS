@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project Weekly Report - Fuel Consumption Analysis</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 20mm 20mm 20mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      color: #000;
+      background-color: #f5f5f5;
+      font-size: 13.5pt;
+      line-height: 1.5;
+    }
+    .print-button-container {
+      text-align: center;
+      padding: 18px 0;
+      background: #2563eb;
+      color: white;
+      font-family: system-ui, -apple-system, sans-serif;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+    .print-button {
+      background: white;
+      color: #2563eb;
+      font-weight: 700;
+      padding: 10px 24px;
+      font-size: 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    .print-button:hover {
+      background: #f0f7ff;
+    }
+    .page {
+      background: #fff;
+      width: 210mm;
+      min-height: 297mm;
+      margin: 20px auto;
+      padding: 22mm 24mm 24mm 24mm;
+      position: relative;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    @media print {
+      body {
+        background: #fff;
+      }
+      .print-button-container {
+        display: none !important;
+      }
+      .page {
+        margin: 0;
+        padding: 10mm 15mm 15mm 15mm;
+        width: 100%;
+        min-height: 100vh;
+        box-shadow: none;
+        page-break-after: always;
+      }
+    }
+    .college-header {
+      text-align: center;
+      position: relative;
+    }
+    .college-logo-container {
+      position: absolute;
+      top: -5px;
+      right: 0;
+      text-align: right;
+    }
+    .logo-badge {
+      font-family: Arial, sans-serif;
+      font-weight: 800;
+      font-size: 11pt;
+      color: #8b263e;
+      line-height: 1.1;
+      letter-spacing: 0.5px;
+    }
+    .logo-sub {
+      font-size: 6.5pt;
+      color: #666;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    .college-name {
+      font-size: 15.5pt;
+      font-weight: bold;
+      color: #000;
+      margin-top: 10px;
+      margin-bottom: 6px;
+      letter-spacing: 0.2px;
+    }
+    .dept-line {
+      border-top: 2px solid #5b2170;
+      margin-bottom: 8px;
+    }
+    .dept-name {
+      font-size: 13pt;
+      font-weight: bold;
+      color: #000;
+      margin-bottom: 6px;
+    }
+    .report-title {
+      font-size: 13.5pt;
+      font-weight: bold;
+      color: #000;
+      letter-spacing: 0.5px;
+      margin-bottom: 24px;
+    }
+    .project-name-section {
+      margin-bottom: 18px;
+      line-height: 1.45;
+    }
+    .project-name-label {
+      font-weight: bold;
+    }
+    .week-info {
+      font-weight: bold;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .work-list {
+      margin-left: 24px;
+      margin-bottom: 30px;
+    }
+    .work-list li {
+      margin-bottom: 14px;
+      text-align: justify;
+      line-height: 1.45;
+    }
+    .members-section {
+      margin-top: auto;
+      margin-bottom: 35px;
+    }
+    .members-title {
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    .members-list {
+      list-style-type: none;
+      padding-left: 0;
+    }
+    .members-list li {
+      margin-bottom: 4px;
+      font-size: 13pt;
+    }
+    .signatures-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-top: 10px;
+      padding-top: 15px;
+    }
+    .guide-box, .hod-box {
+      width: 45%;
+    }
+    .sig-title {
+      font-weight: bold;
+      font-size: 13pt;
+      margin-bottom: 12px;
+    }
+    .guide-name {
+      font-size: 12.5pt;
+    }
+  </style>
+</head>
+<body>
+
+<div class="print-button-container">
+  <span>📄 Fuel Consumption Analysis — 8-Week Project Report Template</span>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <button class="print-button" onclick="window.print()">🖨️ Print / Save as PDF</button>
+</div>
+
+<!-- ==================== WEEK 1 ==================== -->
+<div class="page">
+  <div>
+    <div class="college-header">
+      <div class="college-logo-container">
+        <div class="logo-badge">GHRaisoni</div>
+        <div class="logo-sub">COLLEGE<br>Engineering and<br>Management<br>Jalgaon</div>
+      </div>
+      <div class="college-name">G H Raisoni College of Engineering and Management, Jalgaon</div>
+    </div>
+    <div class="dept-line"></div>
+    <div style="text-align: center;">
+      <div class="dept-name">Department of CSE (Artificial Intelligence and Machine Learning)</div>
+      <div class="report-title">PROJECT WEEKLY REPORT</div>
+    </div>
+
+    <div class="project-name-section">
+      <span class="project-name-label">Project Name:</span> FuelConsumptionAnalysis: An Intelligent Machine Learning and Generative AI Assistant for Vehicle Fuel Efficiency and Emissions Prediction
+    </div>
+
+    <div class="week-info">
+      <span>Work done during week 1: From Date: 31/08/2026</span>
+      <span>To Date: 06/09/2026</span>
+    </div>
+
+    <ol class="work-list">
+      <li>Studied the problem: consumer fuel expenses and greenhouse gas emissions are escalating due to lack of transparent vehicular consumption metrics; defined project objectives and scope.</li>
+      <li>Literature survey of automotive fuel efficiency modeling, regression techniques (Linear Regression, Ridge, Polynomial, Random Forest), and vehicle consumption datasets.</li>
+      <li>Performed Exploratory Data Analysis (EDA) on vehicular parameters: Engine Size, Cylinders, Transmission variants, Vehicle Classes, and Fuel Types.</li>
+      <li>Wrote the functional requirements (real-time prediction, interactive UI, auth & history tracking, AI automotive chatbot) and non-functional requirements (low latency, responsive design).</li>
+      <li>Carried out the feasibility study (technical feasibility using Python Flask, Scikit-learn, React Vite, and MongoDB, operational, economic) and risk analysis.</li>
+    </ol>
+  </div>
+
+  <div>
+    <div class="members-section">
+      <div class="members-title">Group Members :</div>
+      <ul class="members-list">
+        <li>1. Mahesh Chaudhari</li>
+        <li>2. Mahesh Patil (24213003)</li>
+        <li>3. Group Member 3 (23113010)</li>
+        <li>4. Group Member 4 (23113005)</li>
+      </ul>
+    </div>
+
+    <div class="signatures-section">
+      <div class="guide-box">
+        <div class="sig-title">Guide Name & Sign</div>
+        <div class="guide-name">Dr. Swati Patil</div>
+      </div>
+      <div class="hod-box" style="text-align: right;">
+        <div class="sig-title" style="margin-right: 30px;">HOD</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== WEEK 2 ==================== -->
+<div class="page">
+  <div>
+    <div class="college-header">
+      <div class="college-logo-container">
+        <div class="logo-badge">GHRaisoni</div>
+        <div class="logo-sub">COLLEGE<br>Engineering and<br>Management<br>Jalgaon</div>
+      </div>
+      <div class="college-name">G H Raisoni College of Engineering and Management, Jalgaon</div>
+    </div>
+    <div class="dept-line"></div>
+    <div style="text-align: center;">
+      <div class="dept-name">Department of CSE (Artificial Intelligence and Machine Learning)</div>
+      <div class="report-title">PROJECT WEEKLY REPORT</div>
+    </div>
+
+    <div class="project-name-section">
+      <span class="project-name-label">Project Name:</span> FuelConsumptionAnalysis: An Intelligent Machine Learning and Generative AI Assistant for Vehicle Fuel Efficiency and Emissions Prediction
+    </div>
+
+    <div class="week-info">
+      <span>Work done during week 2: From Date: 07/09/2026</span>
+      <span>To Date: 13/09/2026</span>
+    </div>
+
+    <ol class="work-list">
+      <li>Designed the multi-tier system architecture: React (Vite) single-page frontend, Flask REST API backend, MongoDB NoSQL database, and Google Gemini Generative AI service.</li>
+      <li>Drew the Level 0 and Level 1 data flow diagrams (DFDs) representing user inputs, data preprocessing pipeline, ML inference, and prediction history persistence.</li>
+      <li>Drew the UML diagrams: use case, sequence, activity, and class diagrams for prediction workflows and conversational automotive assistance.</li>
+      <li>Designed MongoDB database schemas for User authentication, session management, and persistent prediction history records.</li>
+      <li>Finalised hardware and software requirements and the technology stack (Python, Flask, Scikit-learn, React 18, Vite, Tailwind CSS, MongoDB, Gemini API).</li>
+    </ol>
+  </div>
+
+  <div>
+    <div class="members-section">
+      <div class="members-title">Group Members :</div>
+      <ul class="members-list">
+        <li>1. Mahesh Chaudhari</li>
+        <li>2. Mahesh Patil (24213003)</li>
+        <li>3. Group Member 3 (23113010)</li>
+        <li>4. Group Member 4 (23113005)</li>
+      </ul>
+    </div>
+
+    <div class="signatures-section">
+      <div class="guide-box">
+        <div class="sig-title">Guide Name & Sign</div>
+        <div class="guide-name">Dr. Swati Patil</div>
+      </div>
+      <div class="hod-box" style="text-align: right;">
+        <div class="sig-title" style="margin-right: 30px;">HOD</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== WEEK 3 ==================== -->
+<div class="page">
+  <div>
+    <div class="college-header">
+      <div class="college-logo-container">
+        <div class="logo-badge">GHRaisoni</div>
+        <div class="logo-sub">COLLEGE<br>Engineering and<br>Management<br>Jalgaon</div>
+      </div>
+      <div class="college-name">G H Raisoni College of Engineering and Management, Jalgaon</div>
+    </div>
+    <div class="dept-line"></div>
+    <div style="text-align: center;">
+      <div class="dept-name">Department of CSE (Artificial Intelligence and Machine Learning)</div>
+      <div class="report-title">PROJECT WEEKLY REPORT</div>
+    </div>
+
+    <div class="project-name-section">
+      <span class="project-name-label">Project Name:</span> FuelConsumptionAnalysis: An Intelligent Machine Learning and Generative AI Assistant for Vehicle Fuel Efficiency and Emissions Prediction
+    </div>
+
+    <div class="week-info">
+      <span>Work done during week 3: From Date: 14/09/2026</span>
+      <span>To Date: 20/09/2026</span>
+    </div>
+
+    <ol class="work-list">
+      <li>Cleaned the vehicle dataset: handled missing values, imputed missing CO2 ratings based on consumption ranges, and standardized transmission codes.</li>
+      <li>Implemented outlier removal using the Interquartile Range (IQR 1.5x rule) on numeric features to eliminate skewed data points.</li>
+      <li>Engineered categorical features: Ordinal encoding for 14 Vehicle Classes and 5 Transmission types, and One-Hot encoding for 4 Fuel Types.</li>
+      <li>Standardized all 9 input features with StandardScaler and serialized the transformation object into scaled_data.sav.</li>
+      <li>Trained the Linear Regression model using a 75/25 train-test split (random_state=51); validated regression performance metrics and serialized the model to trained_model_lr.sav.</li>
+    </ol>
+  </div>
+
+  <div>
+    <div class="members-section">
+      <div class="members-title">Group Members :</div>
+      <ul class="members-list">
+        <li>1. Mahesh Chaudhari</li>
+        <li>2. Mahesh Patil (24213003)</li>
+        <li>3. Group Member 3 (23113010)</li>
+        <li>4. Group Member 4 (23113005)</li>
+      </ul>
+    </div>
+
+    <div class="signatures-section">
+      <div class="guide-box">
+        <div class="sig-title">Guide Name & Sign</div>
+        <div class="guide-name">Dr. Swati Patil</div>
+      </div>
+      <div class="hod-box" style="text-align: right;">
+        <div class="sig-title" style="margin-right: 30px;">HOD</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== WEEK 4 ==================== -->
+<div class="page">
+  <div>
+    <div class="college-header">
+      <div class="college-logo-container">
+        <div class="logo-badge">GHRaisoni</div>
+        <div class="logo-sub">COLLEGE<br>Engineering and<br>Management<br>Jalgaon</div>
+      </div>
+      <div class="college-name">G H Raisoni College of Engineering and Management, Jalgaon</div>
+    </div>
+    <div class="dept-line"></div>
+    <div style="text-align: center;">
+      <div class="dept-name">Department of CSE (Artificial Intelligence and Machine Learning)</div>
+      <div class="report-title">PROJECT WEEKLY REPORT</div>
+    </div>
+
+    <div class="project-name-section">
+      <span class="project-name-label">Project Name:</span> FuelConsumptionAnalysis: An Intelligent Machine Learning and Generative AI Assistant for Vehicle Fuel Efficiency and Emissions Prediction
+    </div>
+
+    <div class="week-info">
+      <span>Work done during week 4: From Date: 21/09/2026</span>
+      <span>To Date: 27/09/2026</span>
+    </div>
+
+    <ol class="work-list">
+      <li>Developed the Flask REST API backend with Flask-CORS cross-origin support and modular routing structure.</li>
+      <li>Implemented the predictor class with input validation, inverse scaling, dual metric output (L/100km & MPG US), and efficiency rating categorization.</li>
+      <li>Created endpoints /api/predict for consumption estimation, /api/options for dropdown metadata, and /api/health for system status.</li>
+      <li>Integrated Google Generative AI (Gemini 2.5 Flash API) on endpoint /api/chat for real-time vehicular and eco-driving guidance.</li>
+      <li>Engineered automotive domain-specific prompts and guardrails to ensure contextual advice and prevent out-of-domain hallucinations.</li>
+    </ol>
+  </div>
+
+  <div>
+    <div class="members-section">
+      <div class="members-title">Group Members :</div>
+      <ul class="members-list">
+        <li>1. Mahesh Chaudhari</li>
+        <li>2. Mahesh Patil (24213003)</li>
+        <li>3. Group Member 3 (23113010)</li>
+        <li>4. Group Member 4 (23113005)</li>
+      </ul>
+    </div>
+
+    <div class="signatures-section">
+      <div class="guide-box">
+        <div class="sig-title">Guide Name & Sign</div>
+        <div class="guide-name">Dr. Swati Patil</div>
+      </div>
+      <div class="hod-box" style="text-align: right;">
+        <div class="sig-title" style="margin-right: 30px;">HOD</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== WEEK 5 ==================== -->
+<div class="page">
+  <div>
+    <div class="college-header">
+      <div class="college-logo-container">
+        <div class="logo-badge">GHRaisoni</div>
+        <div class="logo-sub">COLLEGE<br>Engineering and<br>Management<br>Jalgaon</div>
+      </div>
+      <div class="college-name">G H Raisoni College of Engineering and Management, Jalgaon</div>
+    </div>
+    <div class="dept-line"></div>
+    <div style="text-align: center;">
+      <div class="dept-name">Department of CSE (Artificial Intelligence and Machine Learning)</div>
+      <div class="report-title">PROJECT WEEKLY REPORT</div>
+    </div>
+
+    <div class="project-name-section">
+      <span class="project-name-label">Project Name:</span> FuelConsumptionAnalysis: An Intelligent Machine Learning and Generative AI Assistant for Vehicle Fuel Efficiency and Emissions Prediction
+    </div>
+
+    <div class="week-info">
+      <span>Work done during week 5: From Date: 28/09/2026</span>
+      <span>To Date: 04/10/2026</span>
+    </div>
+
+    <ol class="work-list">
+      <li>Initialized React 18 single-page application using Vite, configuring Tailwind CSS and Shadcn/ui component styling.</li>
+      <li>Implemented the FuelConsumptionForm using React Hook Form and Zod schema validation for strict client-side parameter checks.</li>
+      <li>Added intuitive form input controls: interactive sliders for Engine Size (1.0-8.0L), Cylinders (1-16), CO2 Rating (1-10), and dropdown selectors.</li>
+      <li>Built responsive prediction result cards showing fuel consumption (L/100km), MPG conversion progress bar, CO2 emission calculations, and eco tips.</li>
+      <li>Built the conversational AI chatbot interface (ChatbotPage.jsx) featuring Markdown rendering, animated typing indicators, and message history caching.</li>
+    </ol>
+  </div>
+
+  <div>
+    <div class="members-section">
+      <div class="members-title">Group Members :</div>
+      <ul class="members-list">
+        <li>1. Mahesh Chaudhari</li>
+        <li>2. Mahesh Patil (24213003)</li>
+        <li>3. Group Member 3 (23113010)</li>
+        <li>4. Group Member 4 (23113005)</li>
+      </ul>
+    </div>
+
+    <div class="signatures-section">
+      <div class="guide-box">
+        <div class="sig-title">Guide Name & Sign</div>
+        <div class="guide-name">Dr. Swati Patil</div>
+      </div>
+      <div class="hod-box" style="text-align: right;">
+        <div class="sig-title" style="margin-right: 30px;">HOD</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== WEEK 6 ==================== -->
+<div class="page">
+  <div>
+    <div class="college-header">
+      <div class="college-logo-container">
+        <div class="logo-badge">GHRaisoni</div>
+        <div class="logo-sub">COLLEGE<br>Engineering and<br>Management<br>Jalgaon</div>
+      </div>
+      <div class="college-name">G H Raisoni College of Engineering and Management, Jalgaon</div>
+    </div>
+    <div class="dept-line"></div>
+    <div style="text-align: center;">
+      <div class="dept-name">Department of CSE (Artificial Intelligence and Machine Learning)</div>
+      <div class="report-title">PROJECT WEEKLY REPORT</div>
+    </div>
+
+    <div class="project-name-section">
+      <span class="project-name-label">Project Name:</span> FuelConsumptionAnalysis: An Intelligent Machine Learning and Generative AI Assistant for Vehicle Fuel Efficiency and Emissions Prediction
+    </div>
+
+    <div class="week-info">
+      <span>Work done during week 6: From Date: 05/10/2026</span>
+      <span>To Date: 11/10/2026</span>
+    </div>
+
+    <ol class="work-list">
+      <li>Implemented user authentication with password hashing (werkzeug.security), session management, and HTTP-only cookie support.</li>
+      <li>Developed responsive authentication pages: SignupPage.jsx, LoginPage.jsx, and ProfilePage.jsx with profile edit functionality.</li>
+      <li>Configured MongoDB database connection with automatic reconnection logic and collections for users and predictions.</li>
+      <li>Created the prediction history dashboard (HistoryPage.jsx) displaying past predictions in an interactive tabular layout with timestamps.</li>
+      <li>Implemented statistical analytics cards in the history page: total predictions, average fuel economy, mean CO2 emissions, and top vehicle classes.</li>
+    </ol>
+  </div>
+
+  <div>
+    <div class="members-section">
+      <div class="members-title">Group Members :</div>
+      <ul class="members-list">
+        <li>1. Mahesh Chaudhari</li>
+        <li>2. Mahesh Patil (24213003)</li>
+        <li>3. Group Member 3 (23113010)</li>
+        <li>4. Group Member 4 (23113005)</li>
+      </ul>
+    </div>
+
+    <div class="signatures-section">
+      <div class="guide-box">
+        <div class="sig-title">Guide Name & Sign</div>
+        <div class="guide-name">Dr. Swati Patil</div>
+      </div>
+      <div class="hod-box" style="text-align: right;">
+        <div class="sig-title" style="margin-right: 30px;">HOD</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== WEEK 7 ==================== -->
+<div class="page">
+  <div>
+    <div class="college-header">
+      <div class="college-logo-container">
+        <div class="logo-badge">GHRaisoni</div>
+        <div class="logo-sub">COLLEGE<br>Engineering and<br>Management<br>Jalgaon</div>
+      </div>
+      <div class="college-name">G H Raisoni College of Engineering and Management, Jalgaon</div>
+    </div>
+    <div class="dept-line"></div>
+    <div style="text-align: center;">
+      <div class="dept-name">Department of CSE (Artificial Intelligence and Machine Learning)</div>
+      <div class="report-title">PROJECT WEEKLY REPORT</div>
+    </div>
+
+    <div class="project-name-section">
+      <span class="project-name-label">Project Name:</span> FuelConsumptionAnalysis: An Intelligent Machine Learning and Generative AI Assistant for Vehicle Fuel Efficiency and Emissions Prediction
+    </div>
+
+    <div class="week-info">
+      <span>Work done during week 7: From Date: 12/10/2026</span>
+      <span>To Date: 18/10/2026</span>
+    </div>
+
+    <ol class="work-list">
+      <li>Black-box test cases TC1 to TC15: boundary limits on engine displacement, invalid inputs, unauthorized route protection, duplicate accounts, and chatbot queries.</li>
+      <li>White-box and automated API testing using test_app.py covering model inference, CORS policies, authentication tokens, and database write integrity.</li>
+      <li>Performed cross-browser compatibility and UI testing across desktop, tablet, and mobile browsers with Framer Motion animations.</li>
+      <li>Fixed bugs found during integration testing: resolved feature scaling order mismatch, tuned CORS origin regex patterns, and added MongoDB fallback for offline execution.</li>
+      <li>Created automated startup scripts (start_backend.bat, start_frontend.bat) and drafted comprehensive project documentation (PAGES_DOCUMENTATION.md, HOW_TO_RUN.md).</li>
+    </ol>
+  </div>
+
+  <div>
+    <div class="members-section">
+      <div class="members-title">Group Members :</div>
+      <ul class="members-list">
+        <li>1. Mahesh Chaudhari</li>
+        <li>2. Mahesh Patil (24213003)</li>
+        <li>3. Group Member 3 (23113010)</li>
+        <li>4. Group Member 4 (23113005)</li>
+      </ul>
+    </div>
+
+    <div class="signatures-section">
+      <div class="guide-box">
+        <div class="sig-title">Guide Name & Sign</div>
+        <div class="guide-name">Dr. Swati Patil</div>
+      </div>
+      <div class="hod-box" style="text-align: right;">
+        <div class="sig-title" style="margin-right: 30px;">HOD</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== WEEK 8 ==================== -->
+<div class="page">
+  <div>
+    <div class="college-header">
+      <div class="college-logo-container">
+        <div class="logo-badge">GHRaisoni</div>
+        <div class="logo-sub">COLLEGE<br>Engineering and<br>Management<br>Jalgaon</div>
+      </div>
+      <div class="college-name">G H Raisoni College of Engineering and Management, Jalgaon</div>
+    </div>
+    <div class="dept-line"></div>
+    <div style="text-align: center;">
+      <div class="dept-name">Department of CSE (Artificial Intelligence and Machine Learning)</div>
+      <div class="report-title">PROJECT WEEKLY REPORT</div>
+    </div>
+
+    <div class="project-name-section">
+      <span class="project-name-label">Project Name:</span> FuelConsumptionAnalysis: An Intelligent Machine Learning and Generative AI Assistant for Vehicle Fuel Efficiency and Emissions Prediction
+    </div>
+
+    <div class="week-info">
+      <span>Work done during week 8: From Date: 19/10/2026</span>
+      <span>To Date: 25/10/2026</span>
+    </div>
+
+    <ol class="work-list">
+      <li>Final review of the project report and weekly logsheets with the project guide and incorporated suggested refinements.</li>
+      <li>Preparation of the project presentation slide deck, architecture diagrams, and live demonstration script.</li>
+      <li>Final check of the local runtime deployment with live vehicle test scenarios and Gemini AI chatbot interactions.</li>
+      <li>Final submission of the project report, source code repository, and documentation artifacts.</li>
+      <li>Successfully conducted the final project presentation and live system demonstration.</li>
+    </ol>
+  </div>
+
+  <div>
+    <div class="members-section">
+      <div class="members-title">Group Members :</div>
+      <ul class="members-list">
+        <li>1. Mahesh Chaudhari</li>
+        <li>2. Mahesh Patil (24213003)</li>
+        <li>3. Group Member 3 (23113010)</li>
+        <li>4. Group Member 4 (23113005)</li>
+      </ul>
+    </div>
+
+    <div class="signatures-section">
+      <div class="guide-box">
+        <div class="sig-title">Guide Name & Sign</div>
+        <div class="guide-name">Dr. Swati Patil</div>
+      </div>
+      <div class="hod-box" style="text-align: right;">
+        <div class="sig-title" style="margin-right: 30px;">HOD</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
